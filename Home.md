@@ -1,4 +1,3 @@
-Welcome to the TEAMWORK wiki!
 # Java Telegram Bot API
 Java-библиотека для взаимодействия с [Telegram Bot API](https://core.telegram.org/bots/api)
 * Полная поддержка всех методов Bot API 6.5
